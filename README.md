@@ -1,6 +1,6 @@
 # SolidWorks AI Drawing Hub: From 3D Part to Checked 2D Drawing in One Click
 
-<!-- add image: ![SolidWorks AI Drawing Hub hero infographic](images/hero-infographic.png) -->
+![SolidWorks AI Drawing Hub hero infographic](images/hero-infographic.png)
 <!-- IMAGE: hero-infographic.png — CHALLENGE / SOLUTION / IMPACT poster for SolidWorks AI Drawing Hub (prompt in infographic-prompts.md). -->
 
 *Every part needs a drawing, and most drawings are built the same way: place the views, add the overall sizes, call out the holes, fill the title block, then check it all. SolidWorks AI Drawing Hub is my personal project to automate that routine. A local AI plans the drawing, and a set of drafting rules checks and corrects every decision before anything reaches the sheet.*
@@ -112,7 +112,7 @@ The rules, the AI planning and the pipeline are covered by **95 unit tests** on 
 
 Both modes produced drawings that passed QA. The AI usually chose a richer view set (more sections and projections) and a more compact sheet. The rules still corrected an average of 3.4 decisions per part, such as a wrong scale, duplicate or missing dimensions, or a view that isn't allowed. That is exactly why the rules layer exists.
 
-<!-- add image: ![Architecture infographic](images/architecture-infographic.png) -->
+![Architecture infographic](images/architecture-infographic.png)
 <!-- IMAGE: architecture-infographic.png — workflow from part to checked drawing, AI + rules loop (prompt in infographic-prompts.md). -->
 
 ## Limitations and roadmap
